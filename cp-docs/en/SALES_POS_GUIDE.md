@@ -25,7 +25,7 @@ The POS screen is designed for fast, face-to-face sales — like at a shop count
 2. The POS screen opens with:
    - A **Search Bar** at the top to find products
    - **Product Suggestions** on the right (if enabled)
-   - A **Cart** on the left showing added items
+   - A **Cart** on the left showing added items. The **Subtotal** column shows each line amount without a currency symbol.
 
 3. **Add products** to the cart:
    - Type the product name in the search bar and click the result, OR
@@ -52,6 +52,8 @@ The POS screen is designed for fast, face-to-face sales — like at a shop count
    - Click **Print** to print the receipt
    - Click **Email** to send it to the customer
    - Click **New Sale** to start the next transaction
+
+For **Dojo Pay**, wait for **Payment Received**, then choose **Yes** or **No** at the receipt prompt. The sale clears and the right-side POS buttons become available for the next sale.
 
 📸 *[Screenshot: The POS screen with products in cart and the Pay button highlighted]*
 
@@ -298,6 +300,10 @@ Stock will be restored and the customer's balance will be updated.
 When choosing a customer on a return form, search results display the customer's saved name; the contact ID may appear alongside it when contact IDs are shown in search results.
 
 📸 *[Screenshot: The sell return form showing items being returned]*
+
+### Direct sale returns
+
+In **Sale Returns**, click **Add** to start a direct return. Select the customer and return location, enter the returned quantities, and save. Available stock updates immediately at that location. Editing a saved return applies the difference between the old and new quantities. Open or reload **Products → Stock Quantity Report** to check the updated quantities.
 
 ### Return scheme items
 

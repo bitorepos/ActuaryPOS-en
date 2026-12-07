@@ -1,5 +1,33 @@
 # Version Log
 
+## 4 December 2026 - Held History Outstanding Deliveries
+
+- In **Held & Delivery History**, a sale invoice number appears in red while its product line still has held stock. This includes lines with pending or partial delivery notes. Hover over a red invoice number to see the remaining quantity.
+
+## 4 December 2026 - Monthly Deliveries Opening Stock
+
+- **Opening Stock** in the Monthly Deliveries V/S Stock Closing Report carries forward the previous month’s closing on-hand balance. Invoice-linked returns count on the return date in the monthly stock calculation.
+
+## 4 December 2026 - Stock Value Report Opening Balance
+
+- **As of Date** starts the movement period. **Opening Stock** and its value are based on the balance at the end of the previous day. Purchases and other movements on the selected date appear in their movement columns.
+
+## 4 December 2026 - POS Line Subtotals
+
+- The POS product table shows line subtotals as amounts without a currency symbol.
+
+## 2 December 2026 - Delete Cloud Payments on Workstation Invoices
+
+- The contact Payments tab allows authorized users to delete a cloud-entered sale payment on a workstation invoice. Workstation-entered payments remain protected on the cloud installation.
+
+## 2 December 2026 - Direct Sale Return Stock
+
+- Saving or editing a direct sale return updates available stock immediately at the return location. The Stock Quantity Report uses one active stock record per variation and location.
+
+## 2 December 2026 - POS Buttons After Dojo Payment
+
+- POS resets the sale and re-enables the right-side buttons after a Dojo payment is captured or successfully reconciled.
+
 ## 1 December 2026 - Sales Order Quantity on Add Sale
 
 - Turning off **Enable Sales Order** now saves the disabled setting for the selected location. **Add Sale** hides **Sales Order Quantity** on product rows for that location.
